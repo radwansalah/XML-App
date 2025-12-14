@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Test RSS Feed</title>
+    <link>https://example.com</link>
+    <description>A test RSS feed for unit testing</description>
+    <language>en-us</language>
+    <pubDate>2025-12-13T10:00:00Z</pubDate>
+    <lastBuildDate>2025-12-13T12:00:00Z</lastBuildDate>
+    <copyright>Copyright 2025</copyright>
+    
+    <item>
+      <title>Test Article 1</title>
+      <link>https://example.com/article1</link>
+      <description>This is the first test article description</description>
+      <pubDate>2025-12-13T09:00:00Z</pubDate>
+      <guid>article-1</guid>
+      <author>John Doe</author>
+      <category>Technology</category>
+      <category>Programming</category>
+      <enclosure url="https://example.com/media/audio1.mp3" type="audio/mpeg" length="12345678"/>
+      <content:encoded><![CDATA[<p>Full content of article 1 with <strong>HTML</strong> formatting.</p>]]></content:encoded>
+    </item>
+    
+    <item>
+      <title>Test Article 2</title>
+      <link>https://example.com/article2</link>
+      <description>This is the second test article description</description>
+      <pubDate>2025-12-12T15:30:00Z</pubDate>
+      <guid>article-2</guid>
+      <author>Jane Smith</author>
+      <category>Science</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Invalid Data Test</title>
+    <link>not-a-valid-url</link>
+    <description>Contains invalid data for testing validation</description>
+    
+    <item>
+      <title></title>
+      <link>invalid-link</link>
+      <description>This item has an empty title</description>
+      <pubDate>not-a-date</pubDate>
+      <author>A very long author name that exceeds the maximum allowed length for validation testing purposes and should trigger a validation error when processed by the validation system which has limits on field lengths</author>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Large Feed Performance Test</title>
+    <link>https://example.com/large</link>
+    <description>Feed with many items for performance testing</description>
+    
+    <item>
+      <title>Article 1</title>
+      <link>https://example.com/1</link>
+      <description>Description for article 1 with a lot of text to simulate real-world content that might be quite lengthy and contain multiple sentences with various punctuation marks and formatting.</description>
+      <pubDate>2025-12-13T10:00:00Z</pubDate>
+      <author>Author 1</author>
+      <category>Category A</category>
+    </item>
+    
+    <item>
+      <title>Article 2</title>
+      <link>https://example.com/2</link>
+      <description>Description for article 2</description>
+      <pubDate>2025-12-13T09:00:00Z</pubDate>
+      <author>Author 2</author>
+      <category>Category B</category>
+    </item>
+    
+    <item>
+      <title>Article 3</title>
+      <link>https://example.com/3</link>
+      <description>Description for article 3</description>
+      <pubDate>2025-12-13T08:00:00Z</pubDate>
+      <author>Author 3</author>
+    </item>
+    
+    <item>
+      <title>Article 4</title>
+      <link>https://example.com/4</link>
+      <description>Description for article 4</description>
+      <pubDate>2025-12-13T07:00:00Z</pubDate>
+      <author>Author 4</author>
+    </item>
+    
+    <item>
+      <title>Article 5</title>
+      <link>https://example.com/5</link>
+      <description>Description for article 5</description>
+      <pubDate>2025-12-13T06:00:00Z</pubDate>
+      <author>Author 5</author>
+    </item>
+  </channel>
+</rss>

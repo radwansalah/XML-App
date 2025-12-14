@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Test Atom Feed</title>
+  <link href="https://example.com/atom"/>
+  <updated>2025-12-13T10:00:00Z</updated>
+  <id>https://example.com/atom</id>
+  <subtitle>A test Atom feed for unit testing</subtitle>
+  
+  <entry>
+    <title>Atom Entry 1</title>
+    <link href="https://example.com/atom-entry1"/>
+    <id>atom-entry-1</id>
+    <updated>2025-12-13T09:00:00Z</updated>
+    <summary>Summary of atom entry 1</summary>
+    <author>
+      <name>Alice Johnson</name>
+    </author>
+    <category term="Technology"/>
+  </entry>
+  
+  <entry>
+    <title>Atom Entry 2</title>
+    <link href="https://example.com/atom-entry2"/>
+    <id>atom-entry-2</id>
+    <updated>2025-12-12T14:00:00Z</updated>
+    <summary>Summary of atom entry 2</summary>
+    <author>
+      <name>Bob Williams</name>
+    </author>
+  </entry>
+</feed>

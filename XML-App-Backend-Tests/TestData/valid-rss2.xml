@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Test RSS Feed</title>
+    <link>https://example.com/feed</link>
+    <description>A test RSS feed for unit testing</description>
+    <language>en-us</language>
+    <copyright>Copyright 2025 Test Inc.</copyright>
+    <lastBuildDate>Fri, 13 Dec 2025 12:00:00 GMT</lastBuildDate>
+    <pubDate>Fri, 13 Dec 2025 12:00:00 GMT</pubDate>
+    <item>
+      <title>First Test Article</title>
+      <link>https://example.com/article1</link>
+      <description>This is the first test article with a detailed description.</description>
+      <pubDate>Fri, 13 Dec 2025 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://example.com/article1</guid>
+      <dc:creator>John Doe</dc:creator>
+      <category>Technology</category>
+      <category>Programming</category>
+      <content:encoded><![CDATA[<p>This is the full content of the first article with <strong>HTML</strong> formatting.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Second Test Article</title>
+      <link>https://example.com/article2</link>
+      <description>This is the second test article.</description>
+      <pubDate>Fri, 13 Dec 2025 09:00:00 GMT</pubDate>
+      <guid isPermaLink="false">unique-id-12345</guid>
+      <dc:creator>Jane Smith</dc:creator>
+      <category>News</category>
+      <enclosure url="https://example.com/media/audio.mp3" type="audio/mpeg" length="12345678" />
+    </item>
+  </channel>
+</rss>

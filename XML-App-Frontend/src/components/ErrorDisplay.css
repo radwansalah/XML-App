@@ -1,0 +1,218 @@
+.error-container {
+  background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
+  border: 1px solid #dc2626;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+  box-shadow: var(--shadow-lg);
+  animation: shake 0.5s, fadeIn 0.3s;
+  position: relative;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.error-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.error-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex: 1;
+}
+
+.error-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.error-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.error-close-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.error-close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.error-message {
+  color: #fecaca;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin-bottom: var(--spacing-md);
+  word-break: break-word;
+}
+
+.error-type {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #fca5a5;
+  margin-bottom: var(--spacing-md);
+}
+
+.error-suggestions {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.error-suggestions-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fef3c7;
+  margin-bottom: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.error-suggestions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.error-suggestions-list li {
+  color: #fecaca;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding-left: var(--spacing-lg);
+  position: relative;
+}
+
+.error-suggestions-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+.error-container.network {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+  border-color: #3b82f6;
+}
+
+.error-container.network .error-message {
+  color: #bfdbfe;
+}
+
+.error-container.network .error-type {
+  color: #93c5fd;
+}
+
+.error-container.network .error-suggestions-title {
+  color: #dbeafe;
+}
+
+.error-container.network .error-suggestions-list li {
+  color: #bfdbfe;
+}
+
+.error-container.parsing {
+  background: linear-gradient(135deg, #713f12 0%, #92400e 100%);
+  border-color: #f59e0b;
+}
+
+.error-container.parsing .error-message {
+  color: #fde68a;
+}
+
+.error-container.parsing .error-type {
+  color: #fcd34d;
+}
+
+.error-container.parsing .error-suggestions-title {
+  color: #fef3c7;
+}
+
+.error-container.parsing .error-suggestions-list li {
+  color: #fde68a;
+}
+
+.error-container.validation {
+  background: linear-gradient(135deg, #581c87 0%, #6b21a8 100%);
+  border-color: #a855f7;
+}
+
+.error-container.validation .error-message {
+  color: #e9d5ff;
+}
+
+.error-container.validation .error-type {
+  color: #d8b4fe;
+}
+
+.error-container.validation .error-suggestions-title {
+  color: #f3e8ff;
+}
+
+.error-container.validation .error-suggestions-list li {
+  color: #e9d5ff;
+}
+
+@media (max-width: 768px) {
+  .error-container {
+    padding: var(--spacing-md);
+  }
+
+  .error-header {
+    flex-direction: column;
+  }
+
+  .error-title-wrapper {
+    width: 100%;
+  }
+
+  .error-close-btn {
+    align-self: flex-end;
+  }
+
+  .error-title {
+    font-size: 1.125rem;
+  }
+
+  .error-icon {
+    font-size: 1.5rem;
+  }
+}

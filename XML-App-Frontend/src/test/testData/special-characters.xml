@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Special Characters Test &amp; Symbols</title>
+    <link>https://example.com/special</link>
+    <description>Testing special characters: &lt; &gt; &amp; &quot; &apos;</description>
+    
+    <item>
+      <title>Article with "Quotes" &amp; 'Apostrophes'</title>
+      <link>https://example.com/special/article1</link>
+      <description>Content with special characters: © ® ™ € £ ¥ • – — … « »</description>
+      <pubDate>2025-12-13T10:00:00Z</pubDate>
+      <author>Test &amp; Author</author>
+    </item>
+    
+    <item>
+      <title>Unicode Test: 你好世界 مرحبا العالم Здравствуй мир</title>
+      <link>https://example.com/special/article2</link>
+      <description>Testing various Unicode characters and emojis: 🚀 🌟 💡 🎉</description>
+      <pubDate>2025-12-12T10:00:00Z</pubDate>
+    </item>
+  </channel>
+</rss>

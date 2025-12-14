@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Feed with Special Characters © ™ ® • — " "</title>
+    <link>https://example.com/special</link>
+    <description>Testing special characters &amp; entities &lt; &gt;</description>
+    <item>
+      <title>Article with "Smart Quotes" and — dashes</title>
+      <link>https://example.com/special/1</link>
+      <description>Contains © copyright, • bullets, and unicode characters: 你好世界 🎉</description>
+      <pubDate>Fri, 13 Dec 2025 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Article with HTML entities &amp; &lt;tags&gt;</title>
+      <link>https://example.com/special/2</link>
+      <description>Testing &amp;amp; &amp;lt; &amp;gt; &amp;quot; &amp;apos;</description>
+      <pubDate>Fri, 13 Dec 2025 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

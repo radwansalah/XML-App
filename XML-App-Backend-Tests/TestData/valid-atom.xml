@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Test Atom Feed</title>
+  <link href="https://example.com/atom" />
+  <id>https://example.com/atom</id>
+  <updated>2025-12-13T12:00:00Z</updated>
+  <subtitle>A test Atom feed for unit testing</subtitle>
+  <entry>
+    <title>First Atom Entry</title>
+    <link href="https://example.com/atom/entry1" />
+    <id>https://example.com/atom/entry1</id>
+    <updated>2025-12-13T10:00:00Z</updated>
+    <summary>Summary of the first atom entry</summary>
+    <content type="html">&lt;p&gt;Full content with HTML&lt;/p&gt;</content>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Technology" />
+  </entry>
+  <entry>
+    <title>Second Atom Entry</title>
+    <link href="https://example.com/atom/entry2" />
+    <id>https://example.com/atom/entry2</id>
+    <updated>2025-12-13T09:00:00Z</updated>
+    <summary>Summary of the second atom entry</summary>
+    <author>
+      <name>Jane Smith</name>
+    </author>
+  </entry>
+</feed>
